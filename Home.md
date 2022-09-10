@@ -1,0 +1,1 @@
+Click [here](https://docs.google.com/document/d/1v_l_fquCPxcievLqjXOGHHQMN2Yc1xDBv1819Aupgrw/edit?usp=sharing) for documentation/journal
